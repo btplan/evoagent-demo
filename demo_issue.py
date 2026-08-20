@@ -1,12 +1,8 @@
 import subprocess
 
-
 def deploy(cmd):
-    subprocess.run(cmd, shell=True)
-
+    subprocess.run(cmd, shell=False)
 
 def calculate(data):
     return eval(data)
-
-
-SECRET_KEY = "sk-demo-1234567890"
+SECRET_KEY = 'sk-demo-1234567890'
